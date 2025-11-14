@@ -902,7 +902,7 @@ impl SharedGameState {
             }
         }
 
-        return self.difficulty as u16;
+        return GameDifficulty::Normal as u16;
     }
 
     fn get_locale(constants: &EngineConstants, user_locale: &str) -> Option<Locale> {
